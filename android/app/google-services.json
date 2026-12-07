@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452509401242",
+    "project_id": "firewatch-49e18",
+    "storage_bucket": "firewatch-49e18.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452509401242:android:14b29caf3134227b405f23",
+        "android_client_info": {
+          "package_name": "com.example.firewatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlMzrabvJ8fTxZoI0om5Lc_Y6N2IlPQ5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
